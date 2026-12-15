@@ -26,6 +26,7 @@ Blog posts and web sites that are talking about the general concepts for a Micro
 - [micro-frontends.org](https://micro-frontends.org/) - framework agnostic introduction to Micro Frontends.
 - [Micro frontends—a microservice approach to front-end web development
 ](https://medium.com/@tomsoderlund/micro-frontends-a-microservice-approach-to-front-end-web-development-f325ebdadc16) - a motivation for Micro Frontends.
+- [Micro-Frontends with Next.js](https://kadhar.dev/blog/when-micro-frontends-are-worth-it) - free chapter-by-chapter guide built around a working open-source example: when micro-frontends are worth it, loading remotes at runtime, shared state, single sign-on, routing, failure isolation and testing.
 
 ### Components
 - [Bringing componentization to the web](https://blogs.windows.com/msedgedev/2015/07/14/bringing-componentization-to-the-web-an-overview-of-web-components/) - **must read** that holds true in many aspects even today
@@ -54,6 +55,7 @@ Blog posts and web sites that are talking about the general concepts for a Micro
 - [NUT](https://github.com/nut-project/nut) - A framework born for micro frontends, which is used internally in Netease, currently it supports Vue, React and more
 - [Podium](https://podium-lib.io) - Easy server side composition of microfrontends
 - [Piral](https://piral.io) - an open-source framework for next generation portal applications using micro frontends built on React.
+- [Buffet](https://github.com/kadharmfn/buffet) - open-source Next.js micro frontend setup: a host loads independently deployed React remotes at runtime, with shared state, single sign-on, routing across apps and failure isolation.
 
 ### Graveyard
 - [Polymer Project](https://www.polymer-project.org/) - Google's take on building Web Components won't be used for its upcoming Material Web Components and that says it all
